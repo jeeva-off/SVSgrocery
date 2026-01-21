@@ -1,0 +1,220 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description"
+        content="SVS Grocery Store in Rendadi, Right side of AK Nandhini Textile, Pachiyamman Kovil Street. Order high-quality rice, grains, snacks, and household items via WhatsApp. Local delivery and pickup available.">
+    <title>SVS Grocery Store - Fresh Quality Groceries in Rendadi</title>
+
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+
+    <!-- Icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+
+    <link rel="stylesheet" href="styles.css">
+</head>
+
+<body>
+    <header id="header">
+        <div class="container header-content">
+            <div class="logo">
+                <i class="fa-solid fa-basket-shopping"></i>
+                <span>SVS Grocery</span>
+            </div>
+            <nav>
+                <ul class="nav-links">
+                    <li><a href="#home" data-i18n="nav_home">Home</a></li>
+                    <li><a href="#products" data-i18n="nav_products">Products</a></li>
+                    <li><a href="#contact" data-i18n="nav_contact">Contact</a></li>
+                    <li><a href="settings.html" data-i18n="nav_settings">Settings</a></li>
+                    <li><a href="#order" class="btn-primary-small" data-i18n="nav_order">Order Now</a></li>
+                </ul>
+                <div class="mobile-menu-btn" id="mobile-menu-btn">
+                    <i class="fa-solid fa-bars"></i>
+                </div>
+            </nav>
+        </div>
+    </header>
+
+    <div class="mobile-nav" id="mobile-nav">
+        <a href="#home" data-i18n="nav_home">Home</a>
+        <a href="#products" data-i18n="nav_products">Products</a>
+        <a href="#contact" data-i18n="nav_contact">Contact</a>
+        <a href="settings.html" data-i18n="nav_settings">Settings</a>
+        <a href="#order" data-i18n="nav_order">Order Now</a>
+    </div>
+
+    <main>
+        <!-- Hero Section -->
+        <section id="home" class="hero">
+            <div class="hero-bg"></div>
+            <div class="container hero-content">
+                <h1 class="hero-title fade-in-up" data-i18n="hero_title">Fresh Groceries for <br>Your Daily Needs</h1>
+                <p class="hero-subtitle fade-in-up delay-1" data-i18n="hero_subtitle">Located in Rendadi (Right side of
+                    AK Nandhini Textile), supplying quality Rice, Spices, Snacks & more.</p>
+                <div class="hero-buttons fade-in-up delay-2">
+                    <a href="https://wa.me/916380395010?text=Hello%20SVS%20Grocery%20Store,%20I%20want%20to%20place%20an%20order."
+                        target="_blank" class="btn-primary">
+                        <i class="fa-brands fa-whatsapp"></i> <span data-i18n="hero_btn_order">Order on WhatsApp</span>
+                    </a>
+                    <a href="#products" class="btn-secondary" data-i18n="hero_btn_products">View Products</a>
+                </div>
+            </div>
+        </section>
+
+        <!-- Product Categories -->
+        <section id="products" class="products">
+            <div class="container">
+                <div class="section-header">
+                    <h2 data-i18n="products_title">Our Categories</h2>
+                    <p data-i18n="products_subtitle">Everything you need for your kitchen and home</p>
+                </div>
+
+                <div class="category-grid">
+                    <!-- Rice & Grains -->
+                    <div class="category-card">
+                        <div class="card-icon"><i class="fa-solid fa-bowl-rice"></i></div>
+                        <h3 data-i18n="cat_rice_title">Rice & Grains</h3>
+                        <p data-i18n="cat_rice_desc">Premium quality rice, wheat, and pulses for your daily meals.</p>
+                    </div>
+
+                    <!-- Cooking Oil & Masala -->
+                    <div class="category-card">
+                        <div class="card-icon"><i class="fa-solid fa-bottle-droplet"></i></div>
+                        <h3 data-i18n="cat_oil_title">Oil & Spices</h3>
+                        <p data-i18n="cat_oil_desc">Refined oils, aromatic masalas, and essential cooking ingredients.
+                        </p>
+                    </div>
+
+                    <!-- Biscuits & Snacks -->
+                    <div class="category-card">
+                        <div class="card-icon"><i class="fa-solid fa-cookie-bite"></i></div>
+                        <h3 data-i18n="cat_snacks_title">Biscuits & Snacks</h3>
+                        <p data-i18n="cat_snacks_desc">Tasty treats, cookies, chips, and evening snacks.</p>
+                    </div>
+
+                    <!-- Personal Care -->
+                    <div class="category-card">
+                        <div class="card-icon"><i class="fa-solid fa-pump-soap"></i></div>
+                        <h3 data-i18n="cat_personal_title">Personal Care</h3>
+                        <p data-i18n="cat_personal_desc">Soaps, shampoos, toothpaste, and hygiene essentials.</p>
+                    </div>
+
+                    <!-- Household Products -->
+                    <div class="category-card">
+                        <div class="card-icon"><i class="fa-solid fa-broom"></i></div>
+                        <h3 data-i18n="cat_household_title">Household</h3>
+                        <p data-i18n="cat_household_desc">Cleaning supplies, detergents, and home utility items.</p>
+                    </div>
+
+                    <!-- Dairy & Beverages -->
+                    <div class="category-card">
+                        <div class="card-icon"><i class="fa-solid fa-mug-hot"></i></div>
+                        <h3 data-i18n="cat_dairy_title">Dairy & Beverages</h3>
+                        <p data-i18n="cat_dairy_desc">Fresh milk, tea, coffee, and cool drinks.</p>
+                    </div>
+
+                    <!-- Stationery -->
+                    <div class="category-card">
+                        <div class="card-icon"><i class="fa-solid fa-pen-ruler"></i></div>
+                        <h3 data-i18n="cat_stationery_title">Stationery</h3>
+                        <p data-i18n="cat_stationery_desc">Notebooks, pens, and school essentials.</p>
+                    </div>
+
+                    <!-- Baby Care -->
+                    <div class="category-card">
+                        <div class="card-icon"><i class="fa-solid fa-baby"></i></div>
+                        <h3 data-i18n="cat_baby_title">Baby Care</h3>
+                        <p data-i18n="cat_baby_desc">Diapers, baby food, and gentle care products.</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- WhatsApp / Call to Action -->
+        <section id="order" class="cta-section">
+            <div class="container cta-content">
+                <h2 data-i18n="order_title">Simple & Fast Ordering</h2>
+                <p data-i18n="order_subtitle">No need to navigate complex carts. Just send us your list on WhatsApp!</p>
+                <a href="https://wa.me/916380395010?text=Hello%20SVS%20Grocery%20Store,%20I%20want%20to%20place%20an%20order."
+                    target="_blank" class="btn-whatsapp-large">
+                    <i class="fa-brands fa-whatsapp"></i> <span data-i18n="order_btn">Chat & Order</span>
+                </a>
+            </div>
+        </section>
+
+        <!-- Address / Contact -->
+        <section id="contact" class="contact">
+            <div class="container">
+                <div class="section-header">
+                    <h2 data-i18n="contact_title">Visit Us</h2>
+                    <p data-i18n="contact_subtitle">We are happy to serve you at our store</p>
+                </div>
+
+                <div class="contact-grid">
+                    <div class="contact-info">
+                        <div class="info-item">
+                            <i class="fa-solid fa-location-dot"></i>
+                            <div>
+                                <h4 data-i18n="contact_address_label">Address</h4>
+                                <p>3/40a, Pachiyamman Kovil Street,<br>Renadai, Rendadi, Tamil Nadu 631102,
+                                    India<br>(Right side of AK Nandhini Textile)</p>
+                            </div>
+                        </div>
+                        <div class="info-item">
+                            <i class="fa-solid fa-phone"></i>
+                            <div>
+                                <h4 data-i18n="contact_phone_label">Phone</h4>
+                                <p><a href="tel:+916380395010">+91 63803 95010</a></p>
+                            </div>
+                        </div>
+                        <div class="info-item">
+                            <i class="fa-solid fa-envelope"></i>
+                            <div>
+                                <h4 data-i18n="contact_email_label">Email</h4>
+                                <p><a href="mailto:svsgrocery145@gmail.com">svsgrocery145@gmail.com</a></p>
+                            </div>
+                        </div>
+                        <div class="info-item">
+                            <i class="fa-solid fa-clock"></i>
+                            <div>
+                                <h4 data-i18n="contact_hours_label">Business Hours</h4>
+                                <p data-i18n="contact_hours_value">Mon - Sun: 8:00 AM - 9:00 PM</p>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Map Placeholder -->
+                    <div class="map-container">
+                        <!-- Simulated Map or Embed if available. Using a generic Kodaikanal area embed for demo purposes or just a placeholder visual -->
+                        <iframe
+                            src="https://maps.google.com/maps?q=AK%20Nandhini%20Textile,%20Rendadi+(SVS%20Grocery%20Store)&hl=en&z=17&output=embed"
+                            width="100%" height="100%" style="border:0;" allowfullscreen="" loading="lazy"
+                            referrerpolicy="no-referrer-when-downgrade"></iframe>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer>
+        <div class="container footer-content">
+            <p data-i18n="footer_copy">&copy; 2026 SVS Grocery Store. All rights reserved.</p>
+            <div class="footer-links">
+                <a href="https://wa.me/916380395010"><i class="fa-brands fa-whatsapp"></i></a>
+                <a href="mailto:svsgrocery145@gmail.com"><i class="fa-solid fa-envelope"></i></a>
+                <a href="tel:+916380395010"><i class="fa-solid fa-phone"></i></a>
+            </div>
+        </div>
+    </footer>
+
+    <script src="translations.js"></script>
+    <script src="script.js"></script>
+</body>
+
+</html>
